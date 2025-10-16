@@ -1,0 +1,23 @@
+nav>ul>li>a{
+  font-family: Inter;
+font-weight: 500;
+font-style: Medium;
+font-size: 25.34px;
+leading-trim: NONE;
+line-height: 8.01px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.container{
+  max-width: 1220px;
+  margin: 0 auto;
+}
+.img1{
+  width:  100px;
+  height: 30px;
+
+}
+.button1{
+
+}
